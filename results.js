@@ -1,7 +1,7 @@
 // Uitslagen WK 2026 — automatisch bijgewerkt via football-data.org.
 // Niet handmatig bewerken; dit bestand wordt overschreven door de workflow.
 window.RESULTS = {
-  updated: "4 dec 2026, 07:40",
+  updated: "4 dec 2026, 08:04",
   champion: "Spanje",
   matches: {
     "A-0": [2, 0],
